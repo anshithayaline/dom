@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            font-family: Arial;
+            text-align: center;
+            
+        }
+
+        #zoo{
+            padding: 20px;
+            background: #f0f0f0;
+            border-radius: 15px;
+        }
+
+        .zone{
+            border: 3px dashed gray ;
+            padding: 20px;
+            margin: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 10px;
+
+        }
+
+        button{
+            padding: 12px 25px ;
+            font-size: 18px;
+            cursor: pointer;
+
+        }
+    </style>
+</head>
+<body>
+    <h1> my zoo</h1>
+
+    <div id="zoo">
+        <div class="zone">
+            zone 1: <span id="zone1"></span>
+
+        </div>
+        <div class="zone">
+            zone 2: <span id="zone2"></span>
+        
+        </div>
+        <div class="zone">
+            zone 3: <span id="zone3"></span>
+        
+        </div>
+        <div class="zone">
+           total animals: <span id="total"></span>
+        
+        </div>
+    </div>
+    <br>
+
+    <button onclick="openzoo()">open zoo🦁</button>
+    <p id="zoo-status"></p>
+
+    <script>
+        function openzoo() {
+            document.getElementById("zone1").textContent = " zone 1: lion🦁";
+
+             document.getElementById("zone2").textContent = " zone 2: elephant🐘";
+
+              document.getElementById("zone3").textContent = " zone 3: monkey🐒";
+
+              document.getElementById("zoo").style.background = "lightgreen";
+
+              var total1 = 3;
+
+              document.getElementById("total").textContent = total1;
+
+        }
+    </script>
+    
+</body>
+</html>
